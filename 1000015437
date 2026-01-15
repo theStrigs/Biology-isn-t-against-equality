@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Біологія не проти рівності, або Як влаштована стать, гендер і трансгендерність</title>
+<link rel="icon" href="moon33.png">
+    <link rel="stylesheet" href="./styles.css"> 
+    <style>
+        
+        .contact-section {
+            display: flex; flex-wrap: wrap; gap: 40px; justify-content: center; margin-top: 30px;
+        }
+        .contact-info, .contact-form {
+            flex-basis: 45%; min-width: 300px; 
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 30px; border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.1); 
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { color: var(--accent-color);  }
+        .form-group input, .form-group textarea {
+            border: 1px solid var(--accent-color);
+            background: rgba(0, 0, 0, 0.5); 
+            color: var(--text-color);
+        }
+        .submit-button {
+            background-color: var(--accent-color);
+            color: var(--bg-color); 
+            box-shadow: var(--neon-shadow);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content-wrapper"> 
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Вступ</a></li>
+                    <li><a href="orientation.html">Як формується орієнтація</a></li>
+                    <li><a href="identity.html">Як формується гендерна ідентичність</a></li>
+<li><a href="transgender.html">Звідки беруться трансгендери та інтерсекс люди</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+		<li><a href="test.html" class="active">Тестування</a></li> 
+                    <li><a href="contacts.html">Контакти</a></li> 
+                </ul>
+            </nav>
+        </header>
+
+        </main>
+            
+
+        <main>
+<h1>Анкетування</h1>
+    <style>
+        
+        .survey-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: transparent;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: inherit; 
+            line-height: 1.6;
+        }
+
+        
+        .survey-intro {
+            text-align: justify;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+      
+        .survey-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: transparent;
+        }
+
+        .survey-table td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.3); 
+            vertical-align: middle;
+        }
+
+        .survey-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        
+        .label-cell {
+            width: 40%;
+            font-weight: 600;
+        }
+
+        
+        input[type="text"], select {
+            width: 100%;
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.1); 
+            border: 1px solid rgba(128, 128, 128, 0.5);
+            color: inherit;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        option {
+            background-color: #333; 
+            color: #fff;
+        }
+
+        
+        .submit-btn {
+            margin-top: 20px;
+            padding: 10px 25px;
+            background-color: transparent;
+            border: 2px solid currentColor;
+            color: inherit;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            background-color: rgba(128, 128, 128, 0.2);
+        }
+    </style>
+
+    <div class="survey-container">
+        <div class="survey-intro">
+            
+        </div>
+
+        <form action="#" method="post">
+            <table class="survey-table">
+                <tr>
+                    <td class="label-cell">Біологічна стать (Sex):</td>
+                    <td>
+                        <label><input type="radio" name="bio_sex" value="male"> Чоловіча</label><br>
+                        <label><input type="radio" name="bio_sex" value="female"> Жіноча</label><br>
+                        <label><input type="radio" name="bio_sex" value="intersex"> Інтерсекс-варіація</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-cell">Стать у документах (Legal):</td>
+                    <td>
+                        <select name="legal_sex">
+                            <option value="m">Чоловіча (M)</option>
+                            <option value="f">Жіноча (F)</option>
+                            <option value="x">Інша / X</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-cell">Гендерна ідентичність:</td>
+                    <td>
+                        <input type="text" name="gender_identity" placeholder="Наприклад: небінарна особа">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="label-cell">Бажані займенники:</td>
+                    <td>
+                        <select name="pronouns">
+                            <option value="he">Він / Його</option>
+                            <option value="she">Вона / Її</option>
+                            <option value="they">Вони / Їх</option>
+                            <option value="other">Інше</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+
+            <div style="text-align: right;">
+                <button type="submit" class="submit-btn">Відправити дані</button>
+            </div>
+        </form>
+    </div>
+</main>
+<main>           
+
+
+
+       <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap');
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background-color: rgba(5, 10, 26, 0.95);
+            color: #ffffff;
+            background-attachment: fixed;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: -1;
+        }
+        
+        header {
+            background-color: rgba(10, 20, 40, 0.95);
+            padding: 0;
+            border-bottom: 2px solid #9932cc;
+            box-shadow: 0 0 5px #9932cc, 0 0 10px #4b0082;
+            position: relative;
+            margin: 10px auto 0 auto;
+            width: calc(100% - 20px);
+            max-width: 1920px;
+            border-radius: 8px;
+        }
+        
+        nav {
+            padding: 15px 20px;
+            width: 100%;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        
+        nav ul li {
+            flex: 0 1 auto;
+        }
+        
+        nav ul li a {
+            color: #ffffff !important; /* Додано !important для перевизначення */
+            text-decoration: none;
+            padding: 10px 15px;
+            display: block;
+            text-transform: uppercase;
+            white-space: nowrap;
+            text-align: center;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            font-size: 0.9em;
+        }
+        
+        nav ul li a:hover,
+        nav ul li a.active {
+            color: #9932cc !important; /* Додано !important */
+            text-shadow: 0 0 5px #9932cc, 0 0 10px #4b0082;
+            border: 1px solid #9932cc;
+            background-color: rgba(153, 50, 204, 0.1);
+        }
+        
+        @media screen and (max-width: 768px) {
+            header {
+                width: calc(100% - 16px);
+                margin: 8px auto 0 auto;
+            }
+            
+            nav ul {
+                justify-content: space-around;
+                gap: 8px;
+            }
+            
+            nav ul li a {
+                padding: 8px 12px;
+                font-size: 0.85em;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            header {
+                width: calc(100% - 12px);
+                margin: 6px auto 0 auto;
+            }
+            
+            nav {
+                padding: 10px 12px;
+            }
+            
+            nav ul {
+                flex-direction: row;
+                justify-content: center;
+                gap: 6px;
+            }
+            
+            nav ul li {
+                flex: 0 0 calc(50% - 6px);
+            }
+            
+            nav ul li a {
+                padding: 10px 8px;
+                font-size: 0.8em;
+                white-space: normal;
+            }
+        }
+        
+        @media screen and (max-width: 360px) {
+            nav ul li {
+                flex: 0 0 100%;
+            }
+            
+            nav ul li a {
+                padding: 12px 8px;
+            }
+        }
+        
+        .test-container {
+            max-width: 900px;
+            margin: 40px auto 80px auto;
+            padding: 40px;
+            background-color: rgba(15, 25, 45, 0.8);
+            border: 1px solid #9932cc;
+            box-shadow: 0 0 20px rgba(153, 50, 205, 0.4);
+            border-radius: 12px;
+            position: relative;
+        }
+        
+        h1 {
+            color: #9932cc;
+            font-family: 'Caveat', cursive;
+            text-align: center;
+            font-size: 3.5em;
+            text-shadow: 0 0 5px #9932cc, 0 0 10px #4b0082;
+            margin-bottom: 10px;
+        }
+        
+        /* Видаляємо або замінюємо цей стиль */
+        /*
+        a {
+            color: #27CCF5;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        
+        a:visited {
+            color: #89CFF0;
+            text-shadow: 0 0 8px #ffffff;
+        }
+        */
+        
+        /* Замість цього додаємо стилі лише для посилань в контенті */
+        .test-container a {
+            color: #27CCF5 !important;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .test-container a:hover {
+            color: #ffffff !important;
+            text-decoration: underline;
+        }
+        
+        .test-container a:visited {
+            color: #89CFF0 !important;
+            text-shadow: 0 0 8px #ffffff;
+        }
+        
+        .question {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(153, 50, 204, 0.3);
+            text-align: left;
+        }
+        
+        .question h3 {
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: #ffffff;
+            padding: 8px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .option:hover {
+            background-color: rgba(153, 50, 204, 0.1);
+        }
+        
+        .multi-select-note {
+            color: #ffcc00;
+            font-style: italic;
+            margin-bottom: 15px;
+            font-size: 14px;
+            padding: 5px 10px;
+            background-color: rgba(255, 204, 0, 0.1);
+            border-radius: 4px;
+            display: inline-block;
+        }
+        
+        .submit-btn {
+            background-color: #9932cc;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: block;
+            margin: 40px auto;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .submit-btn:hover {
+            background-color: #4b0082;
+            box-shadow: 0 0 10px rgba(153, 50, 204, 0.5);
+        }
+        
+        .result {
+            display: none;
+            text-align: center;
+            padding: 40px;
+            background-color: rgba(10, 20, 40, 0.9);
+            border-radius: 10px;
+            margin-top: 40px;
+            border: 1px solid #9932cc;
+            box-shadow: 0 0 15px rgba(153, 50, 204, 0.3);
+        }
+        
+        .score {
+            font-size: 60px;
+            font-weight: bold;
+            margin: 20px 0;
+            font-family: 'Caveat', cursive;
+        }
+        
+        .comment {
+            font-size: 24px;
+            margin: 30px 0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Caveat', cursive;
+        }
+        
+        .correct {
+            color: #2ecc71;
+            background-color: rgba(46, 204, 113, 0.1);
+            border: 1px solid rgba(46, 204, 113, 0.3);
+        }
+        
+        .incorrect {
+            color: #e74c3c;
+            background-color: rgba(231, 76, 60, 0.1);
+            border: 1px solid rgba(231, 76, 60, 0.3);
+        }
+        
+        .feedback {
+            text-align: left;
+            margin-top: 40px;
+            font-size: 16px;
+            color: #bdc3c7;
+        }
+        
+        .feedback h3 {
+            color: #9932cc;
+            border-bottom: 2px solid #9932cc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .feedback-section {
+            margin: 25px 0;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+        }
+        
+        .question-feedback {
+            margin: 15px 0;
+            padding: 15px;
+            border-left: 4px solid #9932cc;
+            background-color: rgba(255, 255, 255, 0.03);
+        }
+        
+        .correct-answer {
+            color: #2ecc71;
+            font-weight: bold;
+        }
+        
+        .wrong-answer {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .user-answer {
+            background-color: rgba(153, 50, 204, 0.1);
+            padding: 5px 10px;
+            border-radius: 4px;
+            margin: 5px 0;
+            display: inline-block;
+        }
+        
+        .answer-status {
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+        .answer-correct {
+            background-color: rgba(46, 204, 113, 0.2);
+            color: #2ecc71;
+        }
+        
+        .answer-wrong {
+            background-color: rgba(231, 76, 60, 0.2);
+            color: #e74c3c;
+        }
+    </style>
+    <div class="test-container">
+        <h1>Тестування: Гендер, сексуальність та біологічна різноманітність</h1>
+        <p style="text-align: center; color: #89CFF0; margin-bottom: 40px;">20 питань з вибором однієї або декількох відповідей</p>
+        
+        <form id="quizForm">
+            <div class="question">
+                <h3>1. Який аспект статі визначається анатомією та генетикою?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q1" value="a">
+                        Громадянська стать
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="b">
+                        Біологічна стать
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="c">
+                        Гендерна ідентичність
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>2. Які із зазначених термінів описують гендерну ідентичність?</h3>
+                <div class="multi-select-note">(Виберіть одну або декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q2" value="a">
+                        Цисгендерність
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q2" value="b">
+                        Небінарність
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q2" value="c">
+                        Гетеросексуальність
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q2" value="d">
+                        Гендерквір
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>3. Що таке сексуальна орієнтація?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q3" value="a">
+                        Біологічні характеристики людини
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q3" value="b">
+                        Романтичний, емоційний та сексуальний потяг до інших людей
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q3" value="c">
+                        Юридичний статус у документах
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>4. Які види потягу виділяють у моделі розділеного потягу?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q4" value="a">
+                        Сексуальний потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q4" value="b">
+                        Романтичний потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q4" value="c">
+                        Економічний потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q4" value="d">
+                        Естетичний потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q4" value="e">
+                        Сенсуальний потяг
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>5. Які тварини демонструють одностатеву поведінку?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q5" value="a">
+                        Лебеді-шипуни
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q5" value="b">
+                        Жирафи
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q5" value="c">
+                        Пінгвіни
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q5" value="d">
+                        Японські макаки
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>6. Що таке інтерсексуальність?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q6" value="a">
+                        Сексуальна орієнтація
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q6" value="b">
+                        Особливості тіла, що не відповідають традиційному уявленню про чоловіче або жіноче тіло
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q6" value="c">
+                        Гендерна ідентичність
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>7. Які хромосомні аномалії можуть бути у інтерсекс людей?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q7" value="a">
+                        Синдром XXY (Клайнфельтера)
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q7" value="b">
+                        Синдром XYY
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q7" value="c">
+                        XXX синдром
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>8. Коли починає формуватися гендерна ідентичність у дітей?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q8" value="a">
+                        У підлітковому віці (12-18 років)
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="b">
+                        У дорослому віці
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="c">
+                        У віці 2-6 років
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>9. Що таке а-спектр у сексуальних орієнтаціях?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q9" value="a">
+                        Асексуальність
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q9" value="b">
+                        Аромантичність
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q9" value="c">
+                        Демі-статус
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q9" value="d">
+                        Гетеросексуальність
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>10. Які наукові докази існують щодо біологічних основ трансгендерності?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q10" value="a">
+                        Генетичні дослідження
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q10" value="b">
+                        Дослідження структури мозку
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q10" value="c">
+                        Дослідження фантомних частин тіла
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q10" value="d">
+                        Дослідження статевих гормонів
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>11. У якому віці підлітки починають усвідомлювати свою сексуальну орієнтацію?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q11" value="a">
+                        5-10 років
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q11" value="b">
+                        12-18 років
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q11" value="c">
+                        18-25 років
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>12. Які функції може виконувати одностатева поведінка у тварин?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q12" value="a">
+                        Спільне виховання потомства
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q12" value="b">
+                        Зміцнення соціальних зв'язків
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q12" value="c">
+                        Тренування поведінки
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q12" value="d">
+                        Стратегія виживання при дефіциті партнерів
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>13. Що таке пансексуальність?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q13" value="a">
+                        Потяг до протилежної статі
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q13" value="b">
+                        Здатність відчувати потяг до людей незалежно від їх статі чи гендерної ідентичності
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q13" value="c">
+                        Потяг тільки до своєї статі
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>14. Які періоди розвитку впливають на формування сексуальної орієнтації?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q14" value="a">
+                        Пренатальний період
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q14" value="b">
+                        Раннє дитинство
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q14" value="c">
+                        Підлітковий вік
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q14" value="d">
+                        Доросле життя
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>15. Що таке гендерна флюїдність?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q15" value="a">
+                        Зміна гендерної ідентичності з часом
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q15" value="b">
+                        Відсутність гендерної ідентичності
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q15" value="c">
+                        Ідентифікація з обома статями одночасно
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>16. Які фактори впливають на формування гендерної ідентичності до народження?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q16" value="a">
+                        Гормональний вплив
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q16" value="b">
+                        Нейронні зв'язки
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q16" value="c">
+                        Виховання батьків
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q16" value="d">
+                        Культурне середовище
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>17. Чим відрізняється омнісексуальність від пансексуальності?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q17" value="a">
+                        Різне відсоткове співвідношення потягу до різних гендерів
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q17" value="b">
+                        Потяг тільки до чоловіків
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q17" value="c">
+                        Відсутність відмінностей
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>18. Які види потягу входять до моделі розділеного потягу?</h3>
+                <div class="multi-select-note">(Виберіть декілька відповідей)</div>
+                <div class="options">
+                    <label class="option">
+                        <input type="checkbox" name="q18" value="a">
+                        Платонічний потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q18" value="b">
+                        Альтерований потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q18" value="c">
+                        Економічний потяг
+                    </label>
+                    <label class="option">
+                        <input type="checkbox" name="q18" value="d">
+                        Політичний потяг
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>19. Що таке гендерна ідентичність?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q19" value="a">
+                        Сприйняття людиною самого себе, своєї статі
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q19" value="b">
+                        Юридичний статус
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q19" value="c">
+                        Біологічні характеристики
+                    </label>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>20. Чи впливає інтерсексність на сексуальну орієнтацію?</h3>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q20" value="a">
+                        Так, завжди
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q20" value="b">
+                        Ні, не впливає
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q20" value="c">
+                        Іноді впливає
+                    </label>
+                </div>
+            </div>
+
+            <button type="button" onclick="checkAnswers()" class="submit-btn">Перевірити відповіді</button>
+        </form>
+
+        <div id="result" class="result">
+            <h2 style="color: #9932cc; font-family: 'Caveat', cursive; font-size: 2.5em;">Результати тестування</h2>
+            
+            <div class="score" id="score">0/20</div>
+            
+            <div class="comment" id="comment"></div>
+            
+            <div class="feedback">
+                <div class="feedback-section">
+                    <h3>📊 Ваші відповіді:</h3>
+                    <div id="detailedFeedback"></div>
+                </div>
+                
+                <div class="feedback-section">
+                    <h3>✅ Правильні відповіді:</h3>
+                    <div id="correctAnswersList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const correctAnswers = {
+            q1: ['b'],
+            q2: ['a', 'b', 'd'],
+            q3: ['b'],
+            q4: ['a', 'b', 'd', 'e'],
+            q5: ['a', 'b', 'c', 'd'],
+            q6: ['b'],
+            q7: ['a', 'b'],
+            q8: ['c'],
+            q9: ['a', 'b', 'c'],
+            q10: ['a', 'b', 'c', 'd'],
+            q11: ['b'],
+            q12: ['a', 'b', 'c', 'd'],
+            q13: ['b'],
+            q14: ['a', 'b', 'c'],
+            q15: ['a'],
+            q16: ['a', 'b'],
+            q17: ['a'],
+            q18: ['a', 'b'],
+            q19: ['a'],
+            q20: ['b']
+        };
+
+        const answerTexts = {
+            q1: { a: "Громадянська стать", b: "Біологічна стать", c: "Гендерна ідентичність" },
+            q2: { a: "Цисгендерність", b: "Небінарність", c: "Гетеросексуальність", d: "Гендерквір" },
+            q3: { a: "Біологічні характеристики людини", b: "Романтичний, емоційний та сексуальний потяг до інших людей", c: "Юридичний статус у документах" },
+            q4: { a: "Сексуальний потяг", b: "Романтичний потяг", c: "Економічний потяг", d: "Естетичний потяг", e: "Сенсуальний потяг" },
+            q5: { a: "Лебеді-шипуни", b: "Жирафи", c: "Пінгвіни", d: "Японські макаки" },
+            q6: { a: "Сексуальна орієнтація", b: "Особливості тіла, що не відповідають традиційному уявленню про чоловіче або жіноче тіло", c: "Гендерна ідентичність" },
+            q7: { a: "Синдром XXY (Клайнфельтера)", b: "Синдром XYY", c: "XXX синдром" },
+            q8: { a: "У підлітковому віці (12-18 років)", b: "У дорослому віці", c: "У віці 2-6 років" },
+            q9: { a: "Асексуальність", b: "Аромантичність", c: "Демі-статус", d: "Гетеросексуальність" },
+            q10: { a: "Генетичні дослідження", b: "Дослідження структури мозку", c: "Дослідження фантомних частин тіла", d: "Дослідження статевих гормонів" },
+            q11: { a: "5-10 років", b: "12-18 років", c: "18-25 років" },
+            q12: { a: "Спільне виховання потомства", b: "Зміцнення соціальних зв'язків", c: "Тренування поведінки", d: "Стратегія виживання при дефіциті партнерів" },
+            q13: { a: "Потяг до протилежної статі", b: "Здатність відчувати потяг до людей незалежно від їх статі чи гендерної ідентичності", c: "Потяг тільки до своєї статі" },
+            q14: { a: "Пренатальний період", b: "Раннє дитинство", c: "Підлітковий вік", d: "Доросле життя" },
+            q15: { a: "Зміна гендерної ідентичності з часом", b: "Відсутність гендерної ідентичності", c: "Ідентифікація з обома статями одночасно" },
+            q16: { a: "Гормональний вплив", b: "Нейронні зв'язки", c: "Виховання батьків", d: "Культурне середовище" },
+            q17: { a: "Різне відсоткове співвідношення потягу до різних гендерів", b: "Потяг тільки до чоловіків", c: "Відсутність відмінностей" },
+            q18: { a: "Платонічний потяг", b: "Альтерований потяг", c: "Економічний потяг", d: "Політичний потяг" },
+            q19: { a: "Сприйняття людиною самого себе, своєї статі", b: "Юридичний статус", c: "Біологічні характеристики" },
+            q20: { a: "Так, завжди", b: "Ні, не впливає", c: "Іноді впливає" }
+        };
+
+        const explanations = {
+            q1: "Біологічна стать визначається анатомією та генетикою, на відміну від гендерної ідентичності чи громадянської статі.",
+            q2: "Гендерна ідентичність включає цисгендерність, небінарність та гендерквір, але не сексуальну орієнтацію (гетеросексуальність).",
+            q3: "Сексуальна орієнтація — це термін для позначення романтичного, емоційного та сексуального потягу до інших людей.",
+            q4: "Модель розділеного потягу включає сексуальний, романтичний, естетичний та сенсуальний потяг.",
+            q5: "Усі зазначені тварини демонструють одностатеву поведінку в природі.",
+            q6: "Інтерсексуальність — це природна різноманітність людського тіла, що не відповідає традиційному уявленню про чоловіче або жіноче тіло.",
+            q7: "Синдром XXY (Клайнфельтера) та XYY є хромосомними аномаліями у інтерсекс людей.",
+            q8: "Гендерна ідентичність починає формуватися у віці 2-6 років.",
+            q9: "А-спектр включає асексуальність, аромантичність та демі-статус.",
+            q10: "Усі зазначені наукові дослідження підтверджують біологічні основи трансгендерності.",
+            q11: "Підлітки починають усвідомлювати свою сексуальну орієнтацію у віці 12-18 років.",
+            q12: "Одностатева поведінка у тварин виконує всі зазначені функції.",
+            q13: "Пансексуальність — це здатність відчувати потяг до людей незалежно від їх статі чи гендерної ідентичності.",
+            q14: "Сексуальна орієнтація формується в пренатальний період, ранньому дитинстві та підлітковому віці.",
+            q15: "Гендерна флюїдність — це зміна гендерної ідентичності з часом.",
+            q16: "Гормональний вплив та нейронні зв'язки формуються до народження.",
+            q17: "Омнісексуальність має різне відсоткове співвідношення потягу до різних гендерів.",
+            q18: "До моделі розділеного потягу входять платонічний та альтерований потяг.",
+            q19: "Гендерна ідентичність — це сприйняття людиною самого себе, своєї статі.",
+            q20: "Інтерсексність не впливає на сексуальну орієнтацію."
+        };
+
+        function checkAnswers() {
+            let score = 0;
+            const totalQuestions = 20;
+            let detailedHTML = '';
+            let correctAnswersHTML = '';
+
+            for (let q = 1; q <= totalQuestions; q++) {
+                const questionName = `q${q}`;
+                const correct = correctAnswers[questionName];
+                let isCorrect = false;
+                let userAnswers = [];
+                
+                if (correct.length === 1) {
+                    const input = document.querySelector(`input[name="${questionName}"]:checked`);
+                    if (input) {
+                        userAnswers.push(input.value);
+                        if (correct.includes(input.value)) {
+                            score++;
+                            isCorrect = true;
+                        }
+                    }
+                } else {
+                    const inputs = document.querySelectorAll(`input[name="${questionName}"]:checked`);
+                    let allCorrect = true;
+                    let correctCount = 0;
+                    
+                    inputs.forEach(input => {
+                        userAnswers.push(input.value);
+                        if (correct.includes(input.value)) {
+                            correctCount++;
+                        } else {
+                            allCorrect = false;
+                        }
+                    });
+                    
+                    if (allCorrect && correctCount === correct.length && inputs.length === correct.length) {
+                        score++;
+                        isCorrect = true;
+                    }
+                }
+
+                let userAnswersText = '';
+                if (userAnswers.length > 0) {
+                    userAnswers.forEach(ans => {
+                        userAnswersText += answerTexts[questionName][ans] + ', ';
+                    });
+                    userAnswersText = userAnswersText.slice(0, -2);
+                } else {
+                    userAnswersText = 'Не вибрано жодної відповіді';
+                }
+
+                detailedHTML += `
+                    <div class="question-feedback">
+                        <strong>Питання ${q}:</strong> 
+                        <span class="user-answer">${userAnswersText}</span>
+                        <span class="answer-status ${isCorrect ? 'answer-correct' : 'answer-wrong'}">
+                            ${isCorrect ? 'ПРАВИЛЬНО ✓' : 'НЕПРАВИЛЬНО ✗'}
+                        </span>
+                        <br><em>${explanations[q] || ''}</em>
+                    </div>
+                `;
+
+                let correctText = '';
+                correct.forEach(ans => {
+                    correctText += `<span class="correct-answer">${answerTexts[questionName][ans]}</span>, `;
+                });
+                correctText = correctText.slice(0, -2);
+                
+                correctAnswersHTML += `
+                    <p><strong>${q}.</strong> ${correctText}</p>
+                `;
+            }
+
+            const resultDiv = document.getElementById('result');
+            const scoreDiv = document.getElementById('score');
+            const commentDiv = document.getElementById('comment');
+            const detailedFeedbackDiv = document.getElementById('detailedFeedback');
+            const correctAnswersListDiv = document.getElementById('correctAnswersList');
+            
+            scoreDiv.textContent = `${score}/${totalQuestions}`;
+            
+            let comment = '';
+            let commentClass = '';
+            if (score >= 18) {
+                comment = 'Відмінно! 🏆 Ви чудово розумієте тему гендеру та сексуальності.';
+                commentClass = 'correct';
+                scoreDiv.style.color = '#2ecc71';
+            } else if (score >= 15) {
+                comment = 'Добре! 👍 У вас гарне розуміння теми, але є простір для вдосконалення.';
+                commentClass = 'correct';
+                scoreDiv.style.color = '#2ecc71';
+            } else if (score >= 10) {
+                comment = 'Задовільно. 📘 Рекомендуємо ще раз вивчити матеріал.';
+                commentClass = '';
+                scoreDiv.style.color = '#f39c12';
+            } else {
+                comment = 'Потрібно більше уваги приділити вивченню теми. 📚';
+                commentClass = 'incorrect';
+                scoreDiv.style.color = '#e74c3c';
+            }
+            
+            commentDiv.textContent = comment;
+            commentDiv.className = `comment ${commentClass}`;
+            
+            detailedFeedbackDiv.innerHTML = detailedHTML;
+            correctAnswersListDiv.innerHTML = correctAnswersHTML;
+            
+            resultDiv.style.display = 'block';
+            
+            resultDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+</main>
+</body>
+</html>

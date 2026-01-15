@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Біологія не проти рівності, або Як влаштована стать, гендер і трансгендерність</title>
+<link rel="icon" href="moon33.png">
+    <link rel="stylesheet" href="./styles.css"> 
+
+</head>
+<body>
+
+    <div class="content-wrapper"> 
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Біологія не проти рівності, або Як влаштована стать, гендер і трансгендерність</a></li>
+                    <li><a href="orientation.html">Як формується орієнтація</a></li>
+                    <li><a href="identity.html">Як формується гендерна ідентичність</a></li>
+<li><a href="transgender.html">Звідки беруться трансгендери та інтерсекс люди</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+		<li><a href="test.html">Тестування</a></li>     
+                    <li><a href="contacts.html">Контакти</a></li> 
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Біологія не проти рівності, або Як влаштована стать, гендер і трансгендерність</h1>
+            
+            <h2>Базові поняття про стать</h2>
+ 
+ <style>
+        .classic-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            color: inherit; 
+            background-color: transparent; 
+        }
+
+        .classic-table th, 
+        .classic-table td {
+            border: 1px solid #555; 
+            padding: 10px;
+            text-align: left;
+        }
+
+        .classic-table th {
+            font-weight: bold;
+            border-bottom: 2px solid #555;
+        }
+
+       
+        .code-snippet {
+            font-family: monospace;
+            font-size: 0.9em;
+            color: #d14; 
+        }
+    </style>
+</head>
+<body>
+
+    <table class="classic-table">
+        <thead>
+            <tr>
+                <th>Аспект статі</th>
+                <th>Опис</th>
+                <th>Приклади</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><b>Біологічна</b></td>
+                <td>Визначається анатомією та генетикою.</td>
+                <td>Чоловік, Жінка, Інтерсекс</td>
+                
+            </tr>
+            <tr>
+                <td><b>Громадянська</b></td>
+                <td>Юридичний статус у документах.</td>
+                <td>Ч, Ж, X (інше)</td>
+                
+            </tr>
+            <tr>
+                <td><b>Гендерна ідентичність</b></td>
+                <td>Внутрішнє самовизначення.</td>
+                <td>Небінарний, Квір, Агендер</td>
+               
+            </tr>
+            <tr>
+                <td><b>Звертання</b></td>
+                <td>Бажані займенники.</td>
+                <td>Він/його, вона/її, вони/їх</td>
+               
+            </tr>
+        </tbody>
+    </table>
+
+
+</main>
+<main>    
+  <h2> Список використаних джерел</h2>
+ <p>Стать, трансгендерність та інтерсекс: 
+   <a href="https://genderindetail.org.ua/library/identichnosti/transgenderism/reasons-of-transgenderism.html" target="_blank">Гендер в деталях</a>.
+<a href="https://www.liebesleben.de/ua/genderna-identichnist/" target="_blank">Liebes leben </a>.
+<a href="https://www.teeviit.ee/youth-info/uk/shho-take-stat-genderna-identichnist-t/" target="_blank">Teevit Info</a>.
+</p>
+<p>Трисомія: 
+   <a href="https://dila.ua/blog/11_vidiv_trisomii.html" target="_blank">Dila</a>.
+</p>
+<p>Що таке сексуальна орієнтація та яка вона буває?:
+   <a href="https://onclinic.ua/blog/shcho-take-seksualna-oriyentatsiya-ta-yaka-vona-buvaye#block-title1" target="_blank">OnClinic</a>.
+</p>
+<p>Як формується орієнтація: 
+   <a href="https://www.instagram.com/p/DGdG1jSiLvL/" target="_blank">БО Інша</a>.
+</p>          
+        </main>
+
+
+    </div>
+
+</body>
+</html>

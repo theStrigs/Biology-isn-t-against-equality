@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Біологія не проти рівності, або Як влаштована стать, гендер і трансгендерність</title>
+<link rel="icon" href="moon33.png">
+    <link rel="stylesheet" href="./styles.css">
+
+    
+    <style>
+        
+        .contact-section {
+            display: flex; flex-wrap: wrap; gap: 40px; justify-content: center; margin-top: 30px;
+        }
+        .contact-info, .contact-form {
+            flex-basis: 45%; min-width: 300px; 
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 30px; border-radius: 8px; 
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.1); 
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { color: var(--accent-color);  }
+        .form-group input, .form-group textarea {
+            border: 1px solid var(--accent-color);
+            background: rgba(0, 0, 0, 0.5); 
+            color: var(--text-color);
+        }
+        .submit-button {
+            background-color: var(--accent-color);
+            color: var(--bg-color); 
+            box-shadow: var(--neon-shadow);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content-wrapper"> 
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Вступ</a></li>
+                    <li><a href="orientation.html">Як формується орієнтація</a></li>
+                    <li><a href="identity.html">Як формується гендерна ідентичність</a></li>
+<li><a href="transgender.html">Звідки беруться трансгендери та інтерсекс люди</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+		<li><a href="test.html">Тестування</a></li>  
+                    <li><a href="contacts.html" class="active">Контакти</a></li> 
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Зв'яжіться з нами</h1>
+            
+            <div class="contact-section">
+                
+                <div class="contact-info">
+                    <h2>Контактна інформація</h2>
+                    <p><strong>Email: </strong> moonlit.tides.blog@gmail.com</p>
+                    <p><strong>Телефон:</strong> +380 44 123 4567</p>
+                </div>
+                
+                <div class="contact-form">
+                    <h2>Надішліть нам повідомлення</h2>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Ваше ім'я</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Ваш Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Повідомлення</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Надіслати</button>
+                    </form>
+                </div>
+                
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

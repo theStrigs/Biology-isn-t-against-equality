@@ -1,0 +1,407 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap');
+
+:root {
+    --bg-color: #050a1a;
+    --text-color: #ffffff;
+    --accent-color: #9932cc;
+    --accent-color2: #42BCF5;
+    --accent-color3: #80DBFF;
+    --accent-dark: #4b0082;
+    --link-blue: #27CCF5;
+    --link-visited: #89CFF0;
+    --neon-shadow: 0 0 5px var(--accent-color), 0 0 10px var(--accent-dark);
+    --neon-shadow2: 0 0 5px var(--accent-color3), 0 0 10px var(--accent-dark);
+    --neon-shadow3: 0 0 5px var(--text-color), 0 0 10px var(--accent-dark);
+    --secondary-bg-color: rgba(15, 25, 45, 0.6);
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comfortaa', sans-serif;
+    color: var(--text-color);
+    background-color: #050a1a;
+    background-image: url('завантаження.jfif');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+}
+
+header {
+    background-color: rgba(10, 20, 40, 0.95);
+    padding: 0;
+    border-bottom: 2px solid var(--accent-color);
+    box-shadow: var(--neon-shadow);
+    position: relative;
+    margin: 10px auto 0 auto;
+    width: calc(100% - 20px);
+    max-width: 1920px;
+    border-radius: 8px;
+}
+
+nav {
+    padding: 15px 20px;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+nav ul li {
+    flex: 0 1 auto;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-align: center;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-size: 0.9em;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: var(--accent-color);
+    text-shadow: var(--neon-shadow);
+    border: 1px solid var(--accent-color);
+    background-color: rgba(153, 50, 204, 0.1);
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        width: calc(100% - 16px);
+        margin: 8px auto 0 auto;
+    }
+    
+    nav ul {
+        justify-content: space-around;
+        gap: 8px;
+    }
+    
+    nav ul li a {
+        padding: 8px 12px;
+        font-size: 0.85em;
+    }
+    
+    h1 {
+        font-size: 2.5em !important;
+    }
+    
+    h2 {
+        font-size: 2em !important;
+    }
+    
+    h3 {
+        font-size: 1.5em !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    header {
+        width: calc(100% - 12px);
+        margin: 6px auto 0 auto;
+    }
+    
+    nav {
+        padding: 10px 12px;
+    }
+    
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 6px;
+    }
+    
+    nav ul li {
+        flex: 0 0 calc(50% - 6px);
+    }
+    
+    nav ul li a {
+        padding: 10px 8px;
+        font-size: 0.8em;
+        white-space: normal;
+    }
+    
+    main {
+        padding: 20px !important;
+        margin: 20px auto 40px auto !important;
+    }
+    
+    h1 {
+        font-size: 2em !important;
+    }
+    
+    h2 {
+        font-size: 1.8em !important;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    nav ul li {
+        flex: 0 0 100%;
+    }
+    
+    nav ul li a {
+        padding: 12px 8px;
+    }
+    
+    h1 {
+        font-size: 1.8em !important;
+    }
+}
+
+main a {
+    color: var(--link-blue) !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    word-break: break-word;
+}
+
+main a:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+    text-shadow: var(--neon-shadow3) !important;
+}
+
+main a:visited {
+    color: var(--link-visited) !important;
+    text-shadow: 0 0 8px #ffffff;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto 80px auto;
+    padding: 40px;
+    background-color: var(--secondary-bg-color);
+    border: 1px solid var(--accent-color);
+    box-shadow: 0 0 20px rgba(153, 50, 205, 0.4);
+    border-radius: 12px;
+    display: block;
+    position: relative;
+    width: calc(100% - 40px);
+}
+
+h1 {
+    color: var(--accent-color) !important;
+    font-family: 'Caveat', cursive;
+    text-align: center;
+    font-size: 3.5em;
+    text-shadow: var(--neon-shadow) !important;
+    margin-top: 0;
+    word-wrap: break-word;
+}
+
+h2 {
+    font-family: 'Caveat', cursive;
+    color: var(--accent-color2);
+    text-align: center;
+    font-size: 3em;
+    text-shadow: var(--neon-shadow2);
+    word-wrap: break-word;
+}
+
+h3 {
+    font-family: 'Caveat', cursive;
+    color: #ffffff !important;
+    text-align: center;
+    font-size: 2em;
+    text-shadow: var(--neon-shadow);
+    word-wrap: break-word;
+}
+
+p {
+    line-height: 1.6;
+    text-align: justify;
+    word-wrap: break-word;
+}
+
+.carousel-item {
+    height: auto;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.carousel-item img {
+    max-width: 100%;
+    max-height: 50vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+}
+
+@media screen and (max-width: 768px) {
+    .carousel-control-prev,
+    .carousel-control-next {
+        display: none !important;
+    }
+    
+    .carousel-item {
+        min-height: 250px;
+    }
+}
+
+mark {
+    background-color: #89CFF0;
+    color: #000;
+    padding: 0 4px;
+    border-radius: 2px;
+    text-decoration: underline;
+    text-decoration-color: #000;
+}
+
+.custom-frame {
+    background-color: rgba(39, 204, 245, 0.1);
+    border: 2px solid #27CCF5;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px 0;
+    box-shadow: 0 0 15px rgba(39, 204, 245, 0.5),
+                0 0 30px rgba(39, 204, 245, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.custom-frame::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg,
+        transparent,
+        rgba(39, 204, 245, 0.3),
+        transparent);
+    border-radius: 12px;
+    z-index: -1;
+    animation: neon-glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes neon-glow {
+    0% {
+        opacity: 0.5;
+        box-shadow: 0 0 20px rgba(39, 204, 245, 0.3);
+    }
+    100% {
+        opacity: 1;
+        box-shadow: 0 0 30px rgba(39, 204, 245, 0.7),
+                    0 0 40px rgba(39, 204, 245, 0.4);
+    }
+}
+
+.custom-frame h2,
+.custom-frame h3,
+.custom-frame h4 {
+    color: #27CCF5 !important;
+    text-shadow: 0 0 8px rgba(39, 204, 245, 0.7);
+    margin-top: 0;
+    font-family: 'Caveat', cursive !important;
+}
+
+.custom-frame p,
+.custom-frame li,
+.custom-frame ul,
+.custom-frame ol {
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.custom-frame ul,
+.custom-frame ol {
+    padding-left: 20px;
+}
+
+.custom-frame li {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.custom-frame li::before {
+    content: "▸";
+    color: #27CCF5;
+    position: absolute;
+    left: -20px;
+}
+
+.test-container .custom-frame {
+    margin: 25px 0;
+    border-left: 5px solid #27CCF5;
+}
+
+@keyframes neon-glow-mobile {
+    0% {
+        opacity: 0.4;
+        box-shadow: 0 0 15px rgba(39, 204, 245, 0.3);
+    }
+    100% {
+        opacity: 0.8;
+        box-shadow: 0 0 25px rgba(39, 204, 245, 0.6);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .custom-frame {
+        padding: 15px;
+        margin: 20px 0;
+    }
+    
+    .custom-frame::before {
+        animation: none;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .custom-frame {
+        padding: 12px;
+    }
+    
+    .custom-frame li::before {
+        left: -15px;
+    }
+    
+    .custom-frame ul,
+    .custom-frame ol {
+        padding-left: 15px;
+    }
+}
